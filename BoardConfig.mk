@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/huawei/a55_a55
+DEVICE_PATH := device/huawei/huawei_mt6853
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
@@ -41,8 +41,8 @@ BOARD_KERNEL_TAGS_OFFSET := 0x00000100
 BOARD_MKBOOTIMG_ARGS += --ramdisk_offset $(BOARD_RAMDISK_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --tags_offset $(BOARD_KERNEL_TAGS_OFFSET)
 BOARD_KERNEL_IMAGE_NAME := Image
-TARGET_KERNEL_CONFIG := a55_a55_defconfig
-TARGET_KERNEL_SOURCE := kernel/huawei/a55_a55
+TARGET_KERNEL_CONFIG := huawei_mt6853_defconfig
+TARGET_KERNEL_SOURCE := kernel/huawei/huawei_mt6853
 
 # Kernel - prebuilt
 TARGET_FORCE_PREBUILT_KERNEL := true

@@ -1,4 +1,4 @@
-# Android device tree for Huawei a55_a55 (a55_a55)
+# Android device tree for Huawei huawei_mt6853 (huawei_mt6853)
 
 ```
 #

@@ -5,4 +5,4 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-LOCAL_PATH := device/huawei/a55_a55
+LOCAL_PATH := device/huawei/huawei_mt6853

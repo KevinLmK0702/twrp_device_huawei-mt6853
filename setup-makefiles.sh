@@ -8,7 +8,7 @@
 
 set -e
 
-DEVICE=a55_a55
+DEVICE=huawei_mt6853
 VENDOR=huawei
 
 # Load extract_utils and do some sanity checks

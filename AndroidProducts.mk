@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_a55_a55.mk
+    $(LOCAL_DIR)/omni_huawei_mt6853.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_a55_a55-user \
-    omni_a55_a55-userdebug \
-    omni_a55_a55-eng
+    omni_huawei_mt6853-user \
+    omni_huawei_mt6853-userdebug \
+    omni_huawei_mt6853-eng
